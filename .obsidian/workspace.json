@@ -164,8 +164,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "10867f25aab49081",
+  "active": "5c2e7fdeff70bc12",
   "lastOpenFiles": [
+    "images/node-select.png",
+    "images/node-expand.png",
+    "images/expand-node.png",
+    "images/select-node.png",
+    "images/Screenshot 2024-05-12 at 12.06.46.png",
+    "images/Screenshot 2024-05-12 at 12.07.07.png",
+    "images/follow-clicks.png",
     "Home.md",
     "README.md",
     "Chapter Graphs.md"
