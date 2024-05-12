@@ -19,7 +19,6 @@ The devil is in the ~~details~~ links:
 ![links](images/link-view.png)
 
 Click a node to view lines in the video where it's mentioned
-
 Click in the transcript to jump to that frame of the video
 
 ![follow](images/follow-clicks.png)
@@ -37,3 +36,6 @@ Click high-lighted node a second time to expand it:
 
 Currently the expansion is generated on the fly, in context of the current topic. If you close the chapter it will disappear though, but also get regenerated when clicked again. I need to improve this to show pre-generated links again from the DB / cache as this quickly gets unwieldy.
 
+It's currently also displaying all links from within any other chapters that mentioned "content" so it gets overwhelming. 
+
+This needs work!
