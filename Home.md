@@ -1,1 +1,3 @@
 KbDevBlog wiki!
+
+[[Chapter Graphs]]
